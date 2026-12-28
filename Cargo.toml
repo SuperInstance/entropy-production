@@ -8,5 +8,8 @@ repository = "https://github.com/SuperInstance/entropy-production"
 keywords = ["thermodynamics", "entropy", "non-equilibrium", "onsager", "physics"]
 categories = ["science"]
 
+homepage = "https://github.com/SuperInstance/entropy-production"
+documentation = "https://docs.rs/entropy-production"
+readme = "README.md"
 [dependencies]
 serde = { version = "1", features = ["derive"] }
